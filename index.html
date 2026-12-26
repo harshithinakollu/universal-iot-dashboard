@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universal IoT Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><b>▥ &nbsp; Universal IoT</b><span id="status" role="status"></span></header>
+<h1>Sensor overview</h1>
+<div class="controls"><select aria-label="Device" id="devices"></select>
+<button id="demo">Load demo</button><button id="export">Export CSV</button></div>
+<section id="cards"></section>
+<article><select aria-label="Metric" id="metric"></select>
+<h2 id="value"></h2>
+<svg viewBox="0 0 800 200" preserveAspectRatio="none" role="img" aria-label="Reading history">
+<defs><linearGradient id="fade" x2="0" y2="1"><stop stop-color="#00aa85" stop-opacity=".32"/><stop offset="1" stop-color="#00aa85" stop-opacity="0"/></linearGradient></defs>
+<polygon fill="url(#fade)"/><polyline fill="none" stroke="#007d68" stroke-width="3"/></svg>
+<footer><span id="start"></span><span id="end"></span></footer></article>
+<details><summary>Connect a server</summary>
+<form><input aria-label="Server URL" id="url" type="url" required value="http://127.0.0.1:8080">
+<input id="token" type="password" placeholder="Bearer token" required autocomplete="off">
+<button>Connect</button></form></details>
+</main><script src="app.js"></script></html>
